@@ -1,5 +1,5 @@
 {
-  "_comment": "Badges TikTok Mint draws after a name. The app reads this file from the repository at startup and every five minutes, so a badge is added by editing it here.",
+  "_comment": "Badges TikTok Mint draws after a name. The app reads this file at startup and every five minutes, so a badge is granted by adding the account id to users here. An empty users list keeps the badge defined but unearned.",
   "_fields": {
     "id": "anything, as long as it is unique",
     "users": "TikTok account ids, the numeric ones that do not change with the username",
@@ -8,7 +8,7 @@
     "title": "the heading of the window the badge opens",
     "text": "what the window says",
     "button": "what the window's button says",
-    "*_ru, *_uk": "the same field in that language; the app picks by the phone's language"
+    "*_ru, *_uk, *_en": "the same field in that language; the app picks by the phone's language"
   },
   "badges": [
     {
@@ -17,16 +17,53 @@
         "7321751563004052486",
         "7413409720789369874"
       ],
-      "title": "о, это я",
-      "title_ru": "о, это я",
-      "title_uk": "о, це я",
+      "title": "Mod creator",
+      "title_ru": "Создатель мода",
+      "title_uk": "Творець моду",
+      "title_en": "Mod creator",
       "text": "Official TikTok Mint account.",
       "text_ru": "Официальный аккаунт TikTok Mint.",
       "text_uk": "Офіційний акаунт TikTok Mint.",
+      "text_en": "Official TikTok Mint account.",
       "button": "Got it",
       "button_ru": "Понятно",
       "button_uk": "Зрозуміло",
-      "image": "kardinebi-1024-glyph.png"
+      "button_en": "Got it",
+      "image": "mint-creator.png"
+    },
+    {
+      "id": "silver_mint",
+      "users": [],
+      "title": "Silver Mint",
+      "title_ru": "Серебряный минт",
+      "title_uk": "Срібний мінт",
+      "title_en": "Silver Mint",
+      "text": "This guy sent me 25 rubles — respect.",
+      "text_ru": "Этот чел скинул мне 25 рублей, уважаю.",
+      "text_uk": "Цей чувак скинув мені 25 рублів — поважаю.",
+      "text_en": "This guy sent me 25 rubles — respect.",
+      "button": "Got it",
+      "button_ru": "Понятно",
+      "button_uk": "Зрозуміло",
+      "button_en": "Got it",
+      "image": "silver-mint.png"
+    },
+    {
+      "id": "diamond_mint",
+      "users": [],
+      "title": "Diamond Mint",
+      "title_ru": "Алмазный минт",
+      "title_uk": "Діамантовий мінт",
+      "title_en": "Diamond Mint",
+      "text": "This legend sent me 70 rubles to support the mod.",
+      "text_ru": "Эта легенда скинула мне на поддержку 70 рублей.",
+      "text_uk": "Ця легенда скинула мені на підтримку 70 рублів.",
+      "text_en": "This legend sent me 70 rubles to support the mod.",
+      "button": "Got it",
+      "button_ru": "Понятно",
+      "button_uk": "Зрозуміло",
+      "button_en": "Got it",
+      "image": "diamond-mint.png"
     }
   ]
 }
