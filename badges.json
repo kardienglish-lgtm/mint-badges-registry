@@ -67,6 +67,25 @@
       "button_uk": "Зрозуміло",
       "button_en": "Got it",
       "image": "diamond-mint.png"
+    },
+    {
+      "id": "mentally_rich",
+      "users": [
+        "7359244021686813697"
+      ],
+      "title": "бейдж для умственно богатых",
+      "title_ru": "бейдж для умственно богатых",
+      "title_uk": "бейдж для розумово багатих",
+      "title_en": "badge for the mentally rich",
+      "text": "если вы видите этот бейдж, то человек перед вами явно кент создателя",
+      "text_ru": "если вы видите этот бейдж, то человек перед вами явно кент создателя",
+      "text_uk": "якщо ви бачите цей бейдж, то людина перед вами явно кент творця",
+      "text_en": "if you see this badge, the person in front of you is clearly the creator's bro",
+      "button": "Понятно",
+      "button_ru": "Понятно",
+      "button_uk": "Зрозуміло",
+      "button_en": "Got it",
+      "image": "mentally-rich.png"
     }
   ],
   "gradients": {
