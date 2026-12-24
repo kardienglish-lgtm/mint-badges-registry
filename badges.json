@@ -50,7 +50,7 @@
       "button_ru": "Понятно",
       "button_uk": "Зрозуміло",
       "button_en": "Got it",
-      "image": "silver-mint.png"
+      "image": "silver-mint-v2.png"
     },
     {
       "id": "diamond_mint",
@@ -76,7 +76,7 @@
       "button_ru": "Понятно",
       "button_uk": "Зрозуміло",
       "button_en": "Got it",
-      "image": "diamond-mint.png"
+      "image": "diamond-mint-v2.png"
     },
     {
       "id": "mentally_rich",
